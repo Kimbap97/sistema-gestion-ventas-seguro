@@ -1,0 +1,18 @@
+
+---
+
+## 📄 3️⃣ `ABOUT.txt`
+
+👉 **Contenido:**
+
+```txt
+Sistema de Gestión de Ventas desarrollado en Python, enfocado en
+Programación Orientada a Objetos, seguridad y buenas prácticas.
+
+Incluye autenticación segura mediante hashing PBKDF2 con salt,
+verificación en tiempo constante y autenticación de dos factores (2FA),
+además de persistencia de datos con SQLite.
+
+Proyecto desarrollado inicialmente como evaluación académica y
+posteriormente optimizado para ser presentado como portafolio profesional.
+
